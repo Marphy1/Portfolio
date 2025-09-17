@@ -393,3 +393,7 @@ body {
   color: #ffdd57; /* highlight color on hover */
   transform: scale(1.2); /* slight zoom effect */
 }
+
+.contact-section p{
+    margin-top: 2rem;
+}

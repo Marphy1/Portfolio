@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio Website</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <!-- Font Awesome icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <a class="logo" href="#">J<span style="color: #ffd700">M</span></a>
+      <ul class="nav-links">
+        <li class="active"><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <script>
+      const navItems = document.querySelectorAll(".nav-links li");
+
+      navItems.forEach((item) => {
+        item.addEventListener("click", () => {
+          // remove active from all
+          navItems.forEach((i) => i.classList.remove("active"));
+          // add active to the clicked one
+          item.classList.add("active");
+        });
+      });
+    </script>
+
+    <section id="home" class="home-section">
+      <div class="home-content">
+        <h2>Hi, It's Me</h2>
+        <h1>John Marphy Capero</h1>
+        <h2>I'm a <span id="changing-word"> Full Stack Developer</span></h2>
+        <div class="btn-sci">
+          <a href="#about" class="btn">About Me</a>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/caperomarphy" target="_blank"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a href="https://www.instagram.com/jm4rfy/" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="mailto:marphycapero56@gmail.com"
+              ><i class="fas fa-envelope"></i
+            ></a>
+            <a href="https://t.me/jmurfy56" target="_blank"
+              ><i class="fab fa-telegram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="home-img">
+        <div class="img-box">
+          <div class="img-item">
+            <img src="image/photo image.png" alt="John Marphy Capero" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          I’m John Marphy Capero, a passionate Full Stack Developer and Game
+          Developer dedicated to creating responsive, user-friendly web
+          applications and engaging games. With a keen eye for detail and a love
+          for clean code, I focus on building efficient, scalable, and
+          maintainable solutions using modern technologies.
+        </p>
+        <p>
+          Beyond coding, I enjoy exploring new frameworks, learning cutting-edge
+          tools, and pushing creative boundaries in both web and game
+          development. My goal is to craft seamless digital experiences that
+          delight users and solve real-world problems.
+        </p>
+
+        <div class="skills">
+          <h3>Skills</h3>
+
+          <!-- Swiper container -->
+          <div class="swiper mySkillsSwiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+              <!-- Slides -->
+              <div class="swiper-slide"><i class="fab fa-html5"></i></div>
+              <div class="swiper-slide"><i class="fab fa-css3-alt"></i></div>
+              <div class="swiper-slide"><i class="fab fa-js"></i></div>
+              <div class="swiper-slide"><i class="fab fa-react"></i></div>
+              <div class="swiper-slide"><i class="fab fa-node"></i></div>
+              <div class="swiper-slide"><i class="fas fa-database"></i></div>
+              <div class="swiper-slide">
+                <i class="devicon-cplusplus-plain colored"></i>
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <!-- Optional navigation or pagination -->
+          <div class="swiper-pagination"></div>
+        
+        </div>
+        
+      </div>
+        <div class="projects-grid">
+            <div class="project-card">
+              <img src="image/certificate.jpg" alt="Project 3" />
+              <h3>Todo List App</h3>
+              <a href="#" target="_blank" class="project-link">View Project</a>
+            </div>
+          </div>
+    </section>
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+    <h2>My Projects</h2>
+<p>Here are some of the projects I’ve built recently:</p>
+
+<div class="projects-grid">
+  <div class="project-card">
+    <!-- wrap the image in the link -->
+    <a href="https://moviecomment.netlify.app" target="_blank">
+      <img src="Image/imiage design.jpg" alt="Portfolio Website" />
+    </a>
+    <h2>MovieHub</h2>
+    <a href="https://moviecomment.netlify.app/signin" target="_blank" class="project-link">
+      View Project
+    </a>
+  </div>
+</div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <h2>Contact Me</h2>
+      <p>
+        Interested in working together or have any questions? Feel free to reach
+        out using the form below or through my social links.
+      </p>
+
+        
+       
+      <div class="contact-info">
+        <div class="social-icons">
+            <a href="https://www.facebook.com/caperomarphy" target="_blank"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a href="https://www.instagram.com/jm4rfy/" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="mailto:marphycapero56@gmail.com"
+              ><i class="fas fa-envelope"></i
+            ></a>
+            <a href="https://t.me/jmurfy56" target="_blank"
+              ><i class="fab fa-telegram"></i
+            ></a>
+          </div>
+      </div>
+    </section>
+    <script src="script.js" defer></script>
+  </body>
+</html>
